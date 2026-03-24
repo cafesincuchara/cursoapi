@@ -59,6 +59,19 @@ JSON
 <img width="1221" height="820" alt="image" src="https://github.com/user-attachments/assets/183b585a-98e5-4861-8443-ac80f744b775" />
 
 
+¿Qué hace @RequestBody?
+  - Espera una respuesta para el cuerpo de nuestra peticion.
+    
+¿Para qué sirve @Valid?
+  - Funciona para validar las anotacion que usamos en nuestra entidad.
+    
+Diferencia entre @NotNull y @NotBlank
+  - @NotNull no permite valores nulos en nuestras atributos.
+  - @NotBlank no permite que el atributo sea vacio.
+    
+¿Por qué usamos List en vez de arreglos?
+  - Usamos List para poder agregar usuarios cursos constantemente, ya que si usamos arreglos tenemos que definir cuantos curso tendremos.
+
 
 
     Resultado esperado: error 400
