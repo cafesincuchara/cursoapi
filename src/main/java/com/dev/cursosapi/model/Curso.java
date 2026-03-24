@@ -11,7 +11,7 @@ public class Curso {
     private String nombre;
     @NotBlank(message = "nombre del docente no puede estar vacio")
     private String docente;
-    @NotNull
+    @NotNull(message = "horas no pueden ser nulas")
     private Integer horas;
 
     public Curso(){
